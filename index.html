@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>NeuSolv | Inicio</title>
+  <link rel="icon" type="image/png" href="imagen/neu.png">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <!-- Barra de navegación superior -->
+  <header class="header-principal">
+        <img src="imagen/logo.jpg" alt="" class="logo" />
+         <nav class="menu">
+      <a href="index.html" id="inicio">Inicio</a>
+      <div class="dropdown">
+        <a href="#" id="proyecto1">Proyecto</a>
+        <div class="submenu">
+          <a href="justificacion.html" id="justificacion">Justificación</a>
+          <a href="analisis.html" id="analisis">Análisis</a>
+          <a href="modelo.html" id="modelo">Modelo de Negocios</a>
+          <a href="mv.html" id="modelo">Misión y visión</a>
+          <a href="publicoObjetivo.html" id="modelo">Público Objetivo</a>
+          <a href="clientes.html" id="modelo">Clientes</a>
+        </div>
+      </div>
+      <a href="servicios.html" id="productos">Productos</a>
+      <a href="contacto.html" id="contactos">Contacto</a>
+    </nav>
+    </header>
+
+   <section class="hero">
+    <h1 id="titulo1">Jabón neutro</h1>
+    <p id="slogan">Más que limpieza, es protección y salud</p>
+    <a href="contacto.html" class="btn-contacto" style="background-color: #6e9873; color: black;" id="contacto">Contáctanos</a>
+  </section>
+ <!-- ==================== CHATBOT ==================== -->
+
+<div class="chatbot-btn" onclick="toggleChat()">
+        💬
+</div>
+
+<div class="chatbot-container" id="chatbot">
+
+    <div class="chat-header">
+
+        <span> Neo IA | NeuSolv</span>
+
+        <span class="cerrar-chat" onclick="toggleChat()">✖</span>
+
+    </div>
+
+    <div class="chat-mensajes" id="chatMensajes">
+
+        <div class="mensaje bot">
+
+             <strong>¡Hola!</strong><br><br>
+
+            Soy <strong>Neo IA</strong>, el asistente virtual de <strong>NeuSolv</strong>.
+
+            <br><br>
+
+            Estoy aquí para ayudarte con información sobre nuestros productos, precios, beneficios e ingredientes.
+
+            <br><br>
+
+            También puedo responder preguntas sobre nuestra misión, visión y público objetivo.
+
+            <br><br>
+
+            Selecciona una pregunta o escribe la tuya.
+
+        </div>
+
+    </div>
+
+    <div class="preguntas">
+
+        <button onclick="preguntaRapida('productos')">
+             Productos
+        </button>
+
+        <button onclick="preguntaRapida('precio')">
+             Precios
+        </button>
+
+        <button onclick="preguntaRapida('beneficios')">
+             Beneficios
+        </button>
+
+        <button onclick="preguntaRapida('ingredientes')">
+             Ingredientes
+        </button>
+
+        <button onclick="preguntaRapida('mision')">
+             Misión
+        </button>
+
+        <button onclick="preguntaRapida('vision')">
+             Visión
+        </button>
+
+        <button onclick="preguntaRapida('publico')">
+             Público
+        </button>
+
+        <button onclick="preguntaRapida('empresa')">
+             Empresa
+        </button>
+
+        <button onclick="preguntaRapida('contacto')">
+             Contacto
+        </button>
+
+    </div>
+
+    <div class="chat-input">
+
+        <input
+            type="text"
+            id="textoChat"
+            placeholder="Escribe una pregunta..."
+            onkeypress="if(event.key==='Enter'){enviarMensaje();}"
+        >
+
+        <button onclick="enviarMensaje()">
+            Enviar
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ==================== FIN CHATBOT ==================== -->
+
+<script src="js.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>NeuSolv | Inicio</title>
+  <link rel="icon" type="image/png" href="imagen/neu.png">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<script src="js.js"></script>
+<body>
+
+  <!-- Barra de navegación superior -->
+    <header class="header-principal">
+        <img src="imagen/logo.jpg" alt="" class="logo" />
+        <nav class="menu">
+        <a href="index.html" id="inicio">Inicio</a>
+        <div class="dropdown">
+        <a href="#" id="proyecto1">Proyecto</a>
+        <div class="submenu">
+          <a href="justificacion.html" id="justificacion">Justificación</a>
+          <a href="analisis.html" id="analisis">Análisis</a>
+          <a href="modelo.html" id="modelo">Modelo de Negocios</a>
+          <a href="mv.html" id="modelo">Misión y visión</a>
+          <a href="publicoObjetivo.html" id="modelo">Público Objetivo</a>
+          <a href="clientes.html" id="modelo">Clientes</a>
+        </div>
+      </div>
+      <a href="servicios.html" id="productos">Productos</a>
+      <a href="contacto.html" id="contactos">Contacto</a>
+    </nav>
+    </header>
+
+    
+<section class="contenido" id="login">
+
+    <div class="caja sombra" style="max-width:450px; margin:auto;">
+        <div id="panelClientes" style="display:none;"></div>
+        <h2 style="text-align:center;">Inicio de Sesión para administradores</h2>
+
+        <label>Usuario</label><br>
+        <input type="text" id="usuario" placeholder="Ingrese el usuario" style="width:100%; padding:10px; margin:10px 0;">
+
+        <label>Contraseña</label><br>
+        <input type="password" id="contrasena" placeholder="Ingrese la contraseña" style="width:100%; padding:10px; margin:10px 0;">
+
+        <button class="btn-contacto" onclick="iniciarSesion()">
+            Ingresar
+        </button>
+
+    </div>
+
+</section>
+
+<section id="contenidoClientes" style="display:none;">
+
+    <section class="contenido">
+
+    <h1 class="titulo-categoria">Clientes Registrados</h1>
+
+    <div class="clientes">
+
+        <div class="card-cliente">
+            <div class="notificacion pendiente">Pedido pendiente</div>
+            <h2>Francis Artavia</h2>
+            <p><strong>Ubicación:</strong> San José</p>
+            <p><strong>Frecuencia:</strong> Semanal</p>
+            <button>Ver historial</button>
+        </div>
+
+        <div class="card-cliente">
+            <div class="notificacion entregado">Sin pedidos pendientes</div>
+            <h2>Mariangel Madrigal</h2>
+            <p><strong>Ubicación:</strong> Alajuela</p>
+            <p><strong>Frecuencia:</strong> Mensual</p>
+            <button>Ver historial</button>
+        </div>
+
+        <div class="card-cliente">
+            <div class="notificacion pendiente">Pedido pendiente</div>
+            <h2>Alannys Mora</h2>
+            <p><strong>Ubicación:</strong> Heredia</p>
+            <p><strong>Frecuencia:</strong> Quincenal</p>
+            <button>Ver historial</button>
+        </div>
+
+        <div class="card-cliente">
+            <div class="notificacion entregado">Sin pedidos pendientes</div>
+            <h2>Mariam Rocha</h2>
+            <p><strong>Ubicación:</strong> Cartago</p>
+            <p><strong>Frecuencia:</strong> Mensual</p>
+            <button>Ver historial</button>
+        </div>
+
+            <div class="card-cliente">
+                <div class="notificacion pendiente">Pedido pendiente</div>
+                <h2>Kilroy Solera</h2>
+                <p><strong>Ubicación:</strong> Limón</p>
+                <p><strong>Frecuencia:</strong> Semanal</p>
+                <button>Ver historial</button>
+            </div>
+
+            <div class="card-cliente">
+                <div class="notificacion entregado">Sin pedidos pendientes</div>
+                         <h2>Jonathan Jiménez</h2>
+                        <p><strong>Ubicación:</strong> Puntarenas</p>
+                        <p><strong>Frecuencia:</strong> Trimestral</p>
+                    <button>Ver historial</button>
+                </div>
+            </div>
+        </div>
+        </section>
+
+</section>
+
+        
+    </body>
+</html>
